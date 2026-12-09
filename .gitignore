@@ -1,0 +1,4 @@
+build/
+*.o
+*.res
+res/icon_preview.png
